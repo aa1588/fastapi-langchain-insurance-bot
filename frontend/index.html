@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNC Insurance - Customer Support</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>PNC Insurance</h1>
+            <p>Homeowners Insurance Support</p>
+        </div>
+
+        <div class="login-section" id="loginSection">
+            <h2>Welcome to PNC Insurance Support</h2>
+            <p>Get help with your homeowners insurance</p>
+            <button onclick="startChat()">Start Chat</button>
+        </div>
+
+        <div class="chat-section" id="chatSection" style="display: none;">
+            <div class="welcome-message" id="welcomeMessage" style="display: none;"></div>
+            
+            <div class="chat-messages" id="chatMessages"></div>
+
+            <div class="chat-input-container">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Type your message..." 
+                    onkeypress="handleKeyPress(event)"
+                />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+            <div class="logout-container">
+                <button class="logout-btn" onclick="logout()">End Chat</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
